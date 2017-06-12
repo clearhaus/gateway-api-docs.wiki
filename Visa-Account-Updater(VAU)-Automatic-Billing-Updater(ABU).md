@@ -1,1 +1,1 @@
-Visa Account Updater(VAU)/Automatic Billing Updater(ABU)
+Notes of a more verbose and internal nature
