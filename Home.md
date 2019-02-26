@@ -1,1 +1,13 @@
-Welcome to the gateway-api-docs wiki!
+## Deploying ##
+
+In your `gateway-api-docs` repository, add the heroku remote:
+```
+git remote add heroku https://git.heroku.com/gateway-api-docs.git
+```
+
+You can then deploy the master branch by making sure it's up to date with `git pull`, and then doing
+```
+git push heroku master
+```
+
+Any changes, of course, need to be merged into master and pulled down locally.
